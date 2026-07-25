@@ -2,7 +2,7 @@ export const pricingData = [
   {
     id: "standard",
     name: "Standard Wallet Trace",
-    price: "$0",
+    price: "$90",
     period: "/ Upfront Fee",
     feeText: "+ 10% Success Restitution Fee",
     description: "Ideal for individual wallet compromises, phishing signatures, and unauthorized token drains.",
@@ -18,7 +18,7 @@ export const pricingData = [
   {
     id: "complex",
     name: "DeFi & Exchange Dispute",
-    price: "$0",
+    price: "$490",
     period: "/ Upfront Fee",
     feeText: "+ 15% Success Restitution Fee",
     description: "Comprehensive forensic investigation for DeFi protocol hacks, liquidity drains, and frozen exchange accounts.",
