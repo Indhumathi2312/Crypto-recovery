@@ -62,7 +62,7 @@ export default function Hero() {
             {/* Two Side-by-Side CTA Buttons (Wunder Style) */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 w-full sm:w-auto mb-10 sm:mb-12">
               <a
-                href="#contact"
+                href="/#contact"
                 className="px-6 sm:px-8 py-4 sm:py-4 rounded-xl bg-secondary hover:bg-secondary-hover text-[#10131A] font-bold text-sm sm:text-base shadow-floating transition-all duration-300 flex items-center justify-center gap-2 group cursor-pointer text-center min-h-[48px]"
               >
                 <span>Get Free Consultation</span>
@@ -70,7 +70,7 @@ export default function Hero() {
               </a>
 
               <a
-                href="#process"
+                href="/#process"
                 className="px-6 sm:px-8 py-4 sm:py-4 rounded-xl border-2 border-white/40 hover:border-white bg-transparent hover:bg-white/10 text-white font-bold text-sm sm:text-base transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer text-center min-h-[48px]"
               >
                 <span>Our Recovery Process</span>

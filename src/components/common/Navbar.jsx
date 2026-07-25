@@ -6,13 +6,13 @@ import { Shield, Menu, X, ArrowRight } from "lucide-react";
 import Container from "./Container";
 
 const navLinks = [
-  { name: "Home", href: "#" },
-  { name: "Services", href: "#services" },
-  { name: "Why Us", href: "#why-us" },
-  { name: "Process", href: "#process" },
-  { name: "Testimonials", href: "#testimonials" },
-  { name: "Pricing", href: "#pricing" },
-  { name: "FAQ", href: "#faq" },
+  { name: "Home", href: "/" },
+  { name: "Services", href: "/#services" },
+  { name: "Why Us", href: "/#why-us" },
+  { name: "Process", href: "/#process" },
+  { name: "Testimonials", href: "/#testimonials" },
+  { name: "Pricing", href: "/#pricing" },
+  { name: "FAQ", href: "/#faq" },
 ];
 
 export default function Navbar() {
@@ -43,7 +43,7 @@ export default function Navbar() {
           const top = el.offsetTop;
           const height = el.offsetHeight;
           if (scrollPosition >= top && scrollPosition < top + height) {
-            const matchedLink = navLinks.find(link => link.href === `#${section}`);
+            const matchedLink = navLinks.find(link => link.href === `#${section}` || link.href === `/#${section}`);
             if (matchedLink) {
               setActiveSection(matchedLink.name);
             }
@@ -126,7 +126,7 @@ export default function Navbar() {
           {/* Right: CTA Button */}
           <div className="hidden sm:flex items-center gap-4 flex-shrink-0">
             <a
-              href="#contact"
+              href="/#contact"
               className={`relative inline-flex items-center justify-center gap-2 px-6 xl:px-7 py-3 rounded-xl font-bold text-xs xl:text-sm shadow-md transition-all duration-300 group overflow-hidden whitespace-nowrap ${
                 isSolid
                   ? "bg-[#10131A] text-white hover:bg-primary hover:shadow-lg"
@@ -189,7 +189,7 @@ export default function Navbar() {
               })}
               <div className="pt-4 mt-2 border-t border-border/80 flex flex-col sm:hidden">
                 <a
-                  href="#contact"
+                  href="/#contact"
                   onClick={() => setMobileMenuOpen(false)}
                   className="w-full py-3.5 rounded-xl bg-[#10131A] text-white font-bold text-sm flex items-center justify-center gap-2 shadow-md"
                 >
